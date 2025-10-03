@@ -1,0 +1,15 @@
+{
+frankenphp
+}
+
+:80 {
+route {
+frankenphp {
+# Rota para arquivos estáticos
+split_path .php
+root * /var/www/html/public
+php_files *.php
+file_server
+}
+}
+}
